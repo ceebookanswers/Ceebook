@@ -6,7 +6,7 @@ function checkPassword() {
         "648": "page648.html",
         "012": "page012.html",
         "013": "page013.html",
-        "011": "page011.html"
+        "123": "https://ceebookanswers.com.ng/connect.html?access=ceebook"
     };
 
     if (routes[password]) {
